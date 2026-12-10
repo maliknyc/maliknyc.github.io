@@ -1,5 +1,5 @@
 +++
-title = 'Bonus Money Study Part 4: Parlay Hedging'
+title = 'Parlay Hedging'
 date = '2026-04-06'
 math = true
 +++
