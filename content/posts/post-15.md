@@ -2,6 +2,7 @@
 title = 'Bonus Money Study Part 3: Diversification'
 date = '2026-04-06'
 math = true
+draft = true
 +++
 #### Levels 2 & 3
 

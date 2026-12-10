@@ -1,6 +1,6 @@
 +++
 title = 'Bonus Money Part 3: Diversification'
-date = '2026-04-06'
+date = '2025-05-17'
 math = true
 +++
 
