@@ -1,13 +1,13 @@
 +++
 title = 'Bonus Money Part 4: Parlay Hedging'
-date = '2026-04-06'
+date = '2025-05-20'
 math = true
 +++
-#### Levels 2 & 3
+
+The idea of parlay hedging emerged from a conversation with a close friend with whom I used to figure out ways to hedge our sportsbook promotions with, among other things betting. While discussing the property of bonus money where its expected value increases with longer odds under fair pricing. He conjectured that this might make parlays particularly effective for hedging bonus money, a suggestion I initially dismissed, as I figured that the compounding vigorish would outweigh the benefit. Luckily, I took a second look at it, discovered he was right, and we fleshed out the process together. I do not know how widely known or practiced this approach is, but was our absolute favorite method of converting bonus money into cash. At standard symmetric -110 odds, it achieves a guaranteed conversion rate of 76.77%, all without committing any additional cash. Under more favorable pricing, the conversion rate could theoretically approach 100%. This post will explore the construction and mechanics of this method.
 
 ## Constructing the Parlay Hedge
 
-Unlike ordinary cash bets, bonus bets return only the winnings and not the original stake. At decimal odds \(D\), a winning cash bet of size \(B\) returns \(BD\), whereas a winning bonus bet of the same size returns \(B(D-1)\). The objective here is to convert as much bonus money as possible into cash without exposing ourselves to uncertainty over the outcomes of the underlying events.
 
 Let \(B\) denote the total available bonus balance, \(n\) the number of legs in each parlay, and \(D\) the decimal odds offered on either outcome of every individual leg. We assume that bonus money is divisible, that parlay odds are obtained by multiplying the decimal odds of the individual legs, and that all bets are accepted and settle normally without pushes or voids.
 
