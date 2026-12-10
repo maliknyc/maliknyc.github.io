@@ -1,14 +1,12 @@
 +++
-title = 'Bonus Money Study Part 1: Setup'
+title = 'Bonus Money Part 1: Setup'
 date = '2025-01-25'
 math = true
 +++
 
-## Introduction
-
 When encountering a sportsbook "bonus bet" or "bonus money" promotion, the naïve consumer may feel as though they've stumbled into a windfall. A more thoughtful, skeptical consumer may dismiss it as an attempt to take them for a ride. Both reactions are understandable, but neither is particularly useful. Bonus bets occupy a more interesting position than either camp typically appreciates—they are not cash, but they are not nothing. Bonus bets return winnings but not stake, which means their value is not fixed; it is a function of how they are used. This subtlety is easy to miss, especially when ads dangle offers like "bet $5, get $200 in bonus bets," or promise to refund a losing first wager in promotional credit. Once the mechanics are understood, we can study how much of this "bonus money" can be extracted as cash, and with as little risk as possible.
 
-## Institutional Setup and Notation
+## Setup and Notation
 
 For most of these posts, we will focus on a specific class of promotional credits that are commonly referred to as *bonus money*. The key contractual feature of the instrument studied here is: when the promotional credit is used to place a wager and that wager wins, the bettor receives only the *profit* from the wager, not the promotional stake itself. To avoid ambiguity, I will use the term *bonus money* to mean exactly that. Formally, a bonus balance \(B>0\) is a non-withdrawable credit that may be staked on an admissible wager, but which is extinguished after use regardless of the wager's outcome. If the wager loses, the bettor receives nothing. If the wager wins at decimal odds \(D>1\), the bettor receives the profit component \(B(D-1)\) in cash or cash-equivalent withdrawable balance, but does not recover the original bonus stake \(B\).
 
@@ -154,4 +152,3 @@ $$
 
 Under fair pricing, \(\mathbb{E}[C]=(D-1)/D\). For a strategy that guarantees a constant cash payout, \(C\) is itself constant and denotes the guaranteed conversion rate. This gives a convenient normalized measure of how efficiently a bonus wager transforms promotional credit into real cash.
 
-**Our next post will go over the single-event hedge.**
