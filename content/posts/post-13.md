@@ -2,6 +2,7 @@
 title = 'Bonus Money Study Part 1: Setup'
 date = '2025-01-25'
 math = true
+draft = true
 +++
 #### Levels 2 & 3
 
